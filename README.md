@@ -1,4 +1,10 @@
-<h1>App Look Like : </h1>
+ # Color Phone Call Theme App
+ 
+Kotlin | API | MVVM | Android Studio <br>
+ • Built a mobile application that allows users to set custom wallpapers for incoming calls. <br>
+ • Implemented MVVM architecture for clean, maintainable, and scalable code. <br>
+ • Integrated API services to fetch and apply dynamic wallpapers in real-time. <br>
+ • Designed an intuitive UI with Material Design components for smooth user experience. <br>
 
 ![img1](https://github.com/user-attachments/assets/c1c27b9f-ee8b-40ca-90dc-41b095aabcfa)
 
