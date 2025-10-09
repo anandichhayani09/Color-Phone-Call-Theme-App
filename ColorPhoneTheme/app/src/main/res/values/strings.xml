@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Color Phone Theme</string>
+    <string name="image">image\n</string>
+    <string name="call_action">Call Action</string>
+    <string name="see_all">See all\n</string>
+    <string name="color_phone">Color Phone</string>
+    <string name="call_screen">Call Screen</string>
+    <string name="random">Random</string>
+    <string name="category_name">Category Name</string>
+    <string name="setting">Setting</string>
+    <string name="flash_alert">Flash Alert</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="button">Button</string>
+    <string name="popular">Popular</string>
+    <string name="newest">Newest</string>
+    <string name="caller_name">Caller Name</string>
+    <string name="number">1234567890</string>
+    <string name="apply">Apply</string>
+    <string name="loading">Loading..0%</string>
+    <string name="contact">Contact</string>
+    <string name="set_call_theme">Set Call Theme</string>
+    <string name="everyone">Everyone</string>
+    <string name="john_doe">John Doe</string>
+</resources>

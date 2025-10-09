@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:padding="@dimen/_3sdp"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/imgScreen"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_225sdp"
+        android:src="@drawable/w3"
+        android:scaleType="fitXY"
+        app:shapeAppearanceOverlay="@style/ImageRoundedCorner"
+        />
+
+
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/animReceive"
+        android:layout_width="@dimen/_50sdp"
+        android:layout_height="@dimen/_50sdp"
+        app:lottie_autoPlay="true"
+        app:lottie_fileName="call_receive.json"
+        app:lottie_loop="true"
+        android:layout_margin="@dimen/_10sdp"
+        android:layout_gravity="bottom|start"
+         />
+
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/animCut"
+        android:layout_width="@dimen/_50sdp"
+        android:layout_height="@dimen/_50sdp"
+        app:lottie_autoPlay="true"
+        app:lottie_fileName="call_cut.json"
+        app:lottie_loop="true"
+        android:layout_margin="@dimen/_10sdp"
+        android:layout_gravity="bottom|end"
+        />
+
+
+</FrameLayout>
